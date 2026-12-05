@@ -1,3 +1,4 @@
+
 # Ehete (እህቴ) + Tell It Once
 
 BRUH-Enat 2026 · Track 01: Reporting GBV and accessing support.
@@ -12,14 +13,14 @@ BRUH-Enat 2026 · Track 01: Reporting GBV and accessing support.
 | 💱 Currency converter | Traders, workers | Convert the secret amount | "Rate alert" |
 | 📅 Calendar | Anyone | Tap the secret date 3 times quickly | "Share my day" |
 
-She chooses the disguise and her own secret when she first opens the app. She can change both later, but only from inside Ehete. Once open, the private space lets her:
+She chooses the disguise and her own secret when she first opens the app. She can change both later, but only from inside Ehete. after she opens it, the private space lets her:
 
 - talk to Ehete by voice or text, in Amharic or English
-- save money nobody knows about in a **Freedom Fund**
-- send a **silent SOS** that looks like a normal action of the disguise
-- **share her story once**: she tells Ehete one time, chooses who can read each part, and shows a **secret code** to the nurse, counsellor or lawyer, so she never has to repeat it
+- save money nobody knows about in a "Freedom Fund"
+- send a "silent SOS" that looks like a normal action of the disguise
+- "share her story once": she tells Ehete one time, chooses who can read each part, and shows a "secret code" to the nurse, counsellor or lawyer, so she never has to repeat it
 
-Services such as clinics, helplines, legal aid and shelters use the **service portal**. They see only what she shared with them. She sees every time someone reads her story.
+Services such as clinics, helplines, legal aid and shelters use the "service portal". They see only what she shared with them. She sees every time someone reads her story.
 
 > All data in this prototype is synthetic.
 
